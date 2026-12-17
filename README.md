@@ -140,4 +140,4 @@ coverage is just adding more entries to `SIGNATURES`.
   scans" feed or shareable report links, that's a Postgres table + one more route
   away (e.g. Vercel Postgres or Supabase).
 
-<!-- repo moved to the 48hourdigital-com org, 2026-12-17 -->
+<!-- repo moved to the 48hourdigital-com org, 2026-12-17 (Vercel Git reconnected) -->
